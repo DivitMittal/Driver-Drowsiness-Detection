@@ -11,7 +11,8 @@ updates:
         patterns: ["*"]
       python-deps:
         applies-to: version-updates
-        patterns: ["*"]  - package-ecosystem: "github-actions"
+        patterns: ["*"]
+  - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "weekly"
